@@ -65,19 +65,3 @@ Update the folder links and descriptions below to match your exact submissions a
 `cs50` `cs50-business` `computer-science-for-business` `harvard-cs50` `cs50-solutions` `cs50-assignments` `tech-literacy` `product-management` `cloud-computing` `web-development`
 
 ---
-
-## License
-
-This repository is shared for educational reference. Please check the `LICENSE` file for reuse terms.
-
-```
-
-### Quick Tips to Boost GitHub Search Ranking
-- **Repository Name & About Section:** Name the repo something clear like `cs50-computer-science-for-business-solutions` and add a concise description plus 5–10 GitHub **Topics** (`cs50`, `harvard`, `computer-science`, `business`, `python`, `web-development`).
-- **Real Deliverables:** Replace placeholder table rows with actual file names, short explanations of *why* a solution works, and any trade-offs you analyzed—detailed, original notes perform better in search than bare code dumps.
-
-[CS50 for Business - Introduction](https://www.youtube.com/watch?v=tT9VMlXRkwE)
-
-This video introduces the CS50 for Business course structure and core themes, which helps align your repository's README overview with the course's scope.
-
-```
