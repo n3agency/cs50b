@@ -1,4 +1,8 @@
 CS50's Computer Science for Business assignments and solutions:
+----------------------------
+<p align="center">
+  <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" width="150" />
+</p>
 
 ```markdown
 # CS50's Computer Science for Business — Assignment Solutions & Notes
